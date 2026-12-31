@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://madameveronik.ca/sitemap.xml
